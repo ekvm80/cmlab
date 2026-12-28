@@ -1,6 +1,33 @@
 const aiResearch = document.querySelector('[data-ai-research]');
 const wikiRoot = 'https://ekvm80.github.io/llm-wiki-en/';
 
+function mountDiagramPreview(panel) {
+  const controls = Array.from(panel.querySelectorAll('[data-preview-summary]'));
+  const detail = panel.querySelector('[data-preview-detail]');
+  const detailBox = detail.parentElement;
+  const label = panel.querySelector('[data-preview-label]');
+  detailBox.id = `${panel.id}-detail`;
+
+  function select(control) {
+    controls.forEach(item => item.setAttribute('aria-pressed', String(item === control)));
+    label.textContent = control.querySelector('strong').textContent;
+    detail.textContent = control.dataset.previewSummary;
+  }
+
+  controls.forEach(control => {
+    control.disabled = false;
+    control.setAttribute('aria-controls', detailBox.id);
+    const counts = control.querySelectorAll('meter');
+    if (counts.length === 2) {
+      const name = control.querySelector('strong').textContent;
+      control.setAttribute('aria-label', `${name}, ${counts[0].value} paper cards, ${counts[1].value} claim-evidence rows`);
+    }
+    control.addEventListener('click', () => select(control));
+  });
+  select(controls.find(control => control.hasAttribute('data-preview-default')) || controls[0]);
+  detailBox.hidden = false;
+}
+
 async function mountWikiPreview(panel) {
   const canvas = panel.querySelector('canvas');
   const ctx = canvas.getContext('2d');
@@ -169,5 +196,6 @@ if (aiResearch) {
   const wikiIndex = panels.findIndex(panel => panel.id === 'ai-panel-wiki');
   selectPanel(wikiIndex);
   tabList.hidden = false;
+  panels.filter(panel => panel.querySelector('[data-preview-summary]')).forEach(mountDiagramPreview);
   mountWikiPreview(panels[wikiIndex]);
 }

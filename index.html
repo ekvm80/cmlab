@@ -6,7 +6,7 @@
   <title>Construction Materials Lab — Chonnam National University</title>
   <meta name="description" content="Construction Materials Lab (건설재료 연구실), (Graduate) Department of Architecture and Civil Engineering, (Undergraduate) School of Architecture, Chonnam National University. Prof. Bang Yeon Lee.">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/ai-research.css?v=2">
+  <link rel="stylesheet" href="css/ai-research.css?v=3">
 </head>
 <body>
 
@@ -85,20 +85,31 @@
 
       <article class="ai-research__panel" id="ai-panel-freedom">
         <figure class="ai-research__diagram ai-research__diagram--infra">
-          <figcaption>Two-layer agent infrastructure</figcaption>
-          <div class="ai-research__stack" aria-hidden="true">
-            <div class="ai-research__layer ai-research__layer--hermes">
-              <strong>Hermes Agent</strong><span>Assistant on Mac</span>
-            </div>
-            <div class="ai-research__layer">
-              <strong>Freedom</strong><span>Shared AI workspace &amp; tools</span>
-            </div>
-            <div class="ai-research__devices"><span>Mac</span><span>Desktop</span><span>Laptop</span></div>
+          <figcaption><span>Remote workflows</span><span class="ai-research__figure-meta">Three access routes</span></figcaption>
+          <div class="ai-research__routes" role="group" aria-label="Explore remote access routes">
+            <div class="ai-research__route-head" aria-hidden="true"><span>Task</span><span>Entry point</span><span>Destination</span></div>
+            <button type="button" class="ai-research__route" disabled data-preview-summary="텔레그램이나 슬랙으로 자료와 지시를 보내면 Mac의 Hermes가 맡은 작업을 처리하고 결과를 보고합니다.">
+              <strong>Delegate</strong><span>Telegram / Slack</span><span><b>Hermes Agent</b><small>Mac</small></span>
+            </button>
+            <button type="button" class="ai-research__route" disabled data-preview-summary="Orca 모바일 앱에서 연구실 본체의 Orca 세션에 접속해 기존 대화와 작업을 이어갑니다.">
+              <strong>Resume a session</strong><span>Orca Mobile</span><span><b>Orca session</b><small>Lab desktop</small></span>
+            </button>
+            <button type="button" class="ai-research__route" disabled data-preview-summary="Chrome Remote Desktop으로 Mac이나 연구실 본체의 화면 전체를 조작하며 파일과 앱을 직접 다룹니다.">
+              <strong>Control the screen</strong><span>Chrome Remote Desktop</span><span><b>Full screen access</b><small>Mac or lab desktop</small></span>
+            </button>
+          </div>
+          <div class="ai-research__foundation">
+            <div><strong>Freedom</strong><small>Shared AI workspace &amp; MCP tools</small></div>
+            <ul aria-label="Devices with the Freedom workspace"><li>Mac</li><li>Lab desktop</li><li>Laptop</li></ul>
           </div>
         </figure>
         <div class="ai-research__copy">
           <h3>Freedom &amp; Hermes</h3>
-          <p lang="ko">Freedom은 여러 기기에서 같은 AI 도구와 연구 자료를 활용하는 공통 작업 환경입니다. Mac의 Hermes는 메신저로 위임받은 업무를 처리하고 결과를 보고합니다.</p>
+          <p lang="ko">Freedom은 Mac·연구실 본체·노트북에서 쓰는 공통 작업 환경이며, Hermes는 Mac에 설치된 업무 위임용 에이전트입니다.</p>
+          <div class="ai-research__selection ai-research__selection--diagram" hidden>
+            <strong data-preview-label></strong>
+            <p lang="ko" aria-live="polite" data-preview-detail></p>
+          </div>
           <a href="https://ekvm80.github.io/freedom/" target="_blank" rel="noopener"><span lang="ko">AI 연구·행정 인프라 가이드</span> <span aria-hidden="true">↗</span></a>
         </div>
       </article>
@@ -134,16 +145,36 @@
 
       <article class="ai-research__panel" id="ai-panel-atlas">
         <figure class="ai-research__diagram ai-research__diagram--atlas">
-          <figcaption>Trace a claim to its source</figcaption>
-          <ol class="ai-research__trace" aria-hidden="true">
-            <li><strong>Claim</strong><span>What did the study find?</span></li>
-            <li><strong>Evidence</strong><span>What supports the finding?</span></li>
-            <li><strong>Paper card</strong><span>Which paper is the source?</span></li>
+          <figcaption><span>Evidence coverage by collection</span><span class="ai-research__figure-meta">290 paper cards · 825 evidence rows</span></figcaption>
+          <div class="ai-research__coverage" role="group" aria-label="Compare evidence coverage by collection">
+            <div class="ai-research__coverage-head" aria-hidden="true"><span>Collection</span><span>Paper cards</span><span>Claim–evidence rows</span></div>
+            <button type="button" class="ai-research__coverage-row" disabled data-preview-summary="ECC 설계와 변형경화의 토대가 되는 문헌을 모은 컬렉션입니다.">
+              <strong>Foundational papers</strong><span><meter min="0" max="120" value="13" aria-hidden="true"></meter><b aria-label="13 paper cards">13</b></span><span><meter min="0" max="271" value="70" aria-hidden="true"></meter><b aria-label="70 claim-evidence rows">70</b></span>
+            </button>
+            <button type="button" class="ai-research__coverage-row" disabled data-preview-summary="높은 인장변형성능을 보이는 ECC·SHCC 문헌을 모은 컬렉션입니다.">
+              <strong>Extreme ductility</strong><span><meter min="0" max="120" value="59" aria-hidden="true"></meter><b aria-label="59 paper cards">59</b></span><span><meter min="0" max="271" value="136" aria-hidden="true"></meter><b aria-label="136 claim-evidence rows">136</b></span>
+            </button>
+            <button type="button" class="ai-research__coverage-row" disabled data-preview-default data-preview-summary="저탄소 결합재와 환경 부담을 줄이는 ECC 배합에 관한 문헌을 모은 컬렉션입니다.">
+              <strong>Sustainable ECC</strong><span><meter min="0" max="120" value="120" aria-hidden="true"></meter><b aria-label="120 paper cards">120</b></span><span><meter min="0" max="271" value="271" aria-hidden="true"></meter><b aria-label="271 claim-evidence rows">271</b></span>
+            </button>
+            <button type="button" class="ai-research__coverage-row" disabled data-preview-summary="ECC를 적용한 보의 휨 성능과 보강에 관한 문헌을 모은 컬렉션입니다.">
+              <strong>ECC beams</strong><span><meter min="0" max="120" value="53" aria-hidden="true"></meter><b aria-label="53 paper cards">53</b></span><span><meter min="0" max="271" value="214" aria-hidden="true"></meter><b aria-label="214 claim-evidence rows">214</b></span>
+            </button>
+            <button type="button" class="ai-research__coverage-row" disabled data-preview-summary="건설재료 연구실의 발표 논문을 모은 컬렉션입니다.">
+              <strong>CML publications</strong><span><meter min="0" max="120" value="45" aria-hidden="true"></meter><b aria-label="45 paper cards">45</b></span><span><meter min="0" max="271" value="134" aria-hidden="true"></meter><b aria-label="134 claim-evidence rows">134</b></span>
+            </button>
+          </div>
+          <ol class="ai-research__provenance" aria-label="Trace a claim to its source">
+            <li>Claim</li><li>Evidence</li><li>Paper card</li>
           </ol>
         </figure>
         <div class="ai-research__copy">
           <h3>ECC Research Atlas</h3>
-          <p lang="ko">ECC·SHCC 문헌의 연구 결과를 근거와 논문 카드로 연결합니다. 개념 네트워크와 연표로 연구의 흐름을 살펴보고, 강의 모듈에서 주요 개념을 학습할 수 있습니다.</p>
+          <p lang="ko">ECC·SHCC 문헌의 연구 결과에서 뒷받침 근거와 원문 출처까지 추적합니다. 다섯 컬렉션별로 논문과 근거가 얼마나 축적됐는지 살펴볼 수 있습니다.</p>
+          <div class="ai-research__selection ai-research__selection--diagram" hidden>
+            <strong data-preview-label></strong>
+            <p lang="ko" aria-live="polite" data-preview-detail></p>
+          </div>
           <a href="https://ekvm80.github.io/ecc-research-atlas/" target="_blank" rel="noopener"
              data-pin-gate
              data-pin-label="ECC Research Atlas"
@@ -387,6 +418,6 @@
 
 <script src="js/nav.js"></script>
 <script src="js/pin-gate.js"></script>
-<script src="js/ai-research.js?v=2"></script>
+<script src="js/ai-research.js?v=3"></script>
 </body>
 </html>
