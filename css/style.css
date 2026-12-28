@@ -56,6 +56,21 @@ header {
   text-decoration: none;
 }
 
+.site-language {
+  flex: 0 0 auto;
+  margin-inline-start: 10px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.site-language:hover { background: rgba(255,255,255,0.15); }
+.site-language:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 .logo-text {
   color: var(--white);
 }
@@ -200,6 +215,14 @@ nav a.active {
 .page-header p {
   opacity: .75;
   font-size: 0.95rem;
+}
+
+.page-header .page-edition {
+  margin-bottom: 4px;
+  color: #e5edf9;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 1;
 }
 
 /* ── CARDS ───────────────────────────────────────────────── */
@@ -650,43 +673,19 @@ footer {
   .research-grid { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 1050px) {
   nav ul { display: none; flex-direction: column; gap: 0; }
   nav ul.open { display: flex; position: absolute; top: 64px; right: 0; background: var(--blue-dark); width: 200px; padding: 8px 0; box-shadow: var(--shadow); }
   nav ul.open li { padding: 0; }
   nav ul.open a { display: block; padding: 10px 20px; border-radius: 0; }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; order: 2; }
+  .site-language { order: 1; margin-inline: auto 6px; }
+}
+
+@media (max-width: 700px) {
   header { position: relative; }
+  .header-inner { padding-inline: 12px; }
   .hero h1 { font-size: 1.5rem; }
-}
-
-/* ── LANGUAGE SWITCH (training.html) ─────────────────────── */
-.lang-switch {
-  display: flex;
-  gap: 2px;
-  margin-left: 10px;
-  flex-shrink: 0;
-}
-
-.lang-switch button {
-  font-family: inherit;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: rgba(255,255,255,0.75);
-  background: rgba(255,255,255,0.10);
-  border: 1px solid rgba(255,255,255,0.20);
-  border-radius: 4px;
-  padding: 4px 9px;
-  cursor: pointer;
-  transition: background .15s, color .15s;
-}
-
-.lang-switch button:hover { background: rgba(255,255,255,0.20); color: #fff; }
-
-.lang-switch button.active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #24160a;
 }
 
 /* show only the active language */
@@ -779,7 +778,6 @@ html[data-lang="ko"] .lang-en { display: none !important; }
 }
 
 @media (max-width: 700px) {
-  .lang-switch { margin-left: auto; margin-right: 8px; }
   .fig-grid.fig-4 { grid-template-columns: 1fr; }
 }
 

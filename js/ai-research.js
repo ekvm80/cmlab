@@ -65,6 +65,7 @@ async function mountWikiPreview(panel) {
   const buttons = Array.from(topics.querySelectorAll('button'));
   const selection = panel.querySelector('[data-wiki-selection]');
   const note = panel.querySelector('[data-wiki-note]');
+  const english = document.documentElement.lang === 'en';
   let selected = -1;
   let neighbors = new Set();
   let focusLinks = [];
@@ -127,11 +128,14 @@ async function mountWikiPreview(panel) {
     neighbors = new Set(focusLinks.map(([from, to]) => from === selected ? to : from));
     buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     if (selected === -1) {
-      selection.textContent = '주제를 선택하면 직접 연결된 노트만 강조됩니다.';
+      selection.textContent = english
+        ? 'Select a topic to highlight its directly linked notes.'
+        : '주제를 선택하면 직접 연결된 노트만 강조됩니다.';
       note.hidden = true;
     } else {
       const node = nodes[selected];
-      selection.textContent = `${node.t} · 연결된 노트 ${format.format(neighbors.size)}개`;
+      const count = format.format(neighbors.size);
+      selection.textContent = english ? `${node.t} · ${count} linked notes` : `${node.t} · 연결된 노트 ${count}개`;
       note.href = new URL(`viewer.html?note=${encodeURIComponent(node.id)}`, wikiRoot).href;
       note.hidden = false;
     }

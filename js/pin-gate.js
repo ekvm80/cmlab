@@ -35,6 +35,26 @@
   /* 모달 DOM을 한 번만 만들어 재사용한다 */
   var overlay, form, input, errorBox, titleBox, cancelBtn;
   var pending = null; // { hash, url, target }
+  var english = document.documentElement.lang === 'en';
+  var copy = english ? {
+    title: 'Enter PIN',
+    instructions: 'This page requires a four-digit PIN.',
+    input: 'Four-digit PIN',
+    invalid: 'The PIN is incorrect.',
+    cancel: 'Cancel',
+    submit: 'Continue',
+    length: 'Enter four digits.',
+    unavailable: 'The PIN could not be checked. Open this page using HTTPS.'
+  } : {
+    title: 'PIN 입력',
+    instructions: '이 페이지는 4자리 PIN이 필요합니다.',
+    input: '4자리 PIN',
+    invalid: 'PIN이 올바르지 않습니다.',
+    cancel: '취소',
+    submit: '확인',
+    length: '4자리 숫자를 입력하세요.',
+    unavailable: 'PIN을 확인할 수 없습니다. https 주소로 접속해 주세요.'
+  };
 
   function buildModal() {
     overlay = document.createElement('div');
@@ -45,15 +65,15 @@
     overlay.style.display = 'none';
     overlay.innerHTML =
       '<div class="pin-modal" role="dialog" aria-modal="true" aria-labelledby="pin-title">' +
-      '<h2 class="pin-title" id="pin-title">PIN 입력</h2>' +
-      '<p class="pin-sub">이 페이지는 4자리 PIN이 필요합니다.</p>' +
+      '<h2 class="pin-title" id="pin-title">' + copy.title + '</h2>' +
+      '<p class="pin-sub">' + copy.instructions + '</p>' +
       '<form class="pin-form">' +
       '<input class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" ' +
-      'maxlength="' + PIN_LENGTH + '" autocomplete="off" aria-label="4자리 PIN">' +
-      '<p class="pin-error" role="alert" hidden>PIN이 올바르지 않습니다.</p>' +
+      'maxlength="' + PIN_LENGTH + '" autocomplete="off" aria-label="' + copy.input + '">' +
+      '<p class="pin-error" role="alert" hidden>' + copy.invalid + '</p>' +
       '<div class="pin-actions">' +
-      '<button type="button" class="pin-btn pin-btn-ghost">취소</button>' +
-      '<button type="submit" class="pin-btn">확인</button>' +
+      '<button type="button" class="pin-btn pin-btn-ghost">' + copy.cancel + '</button>' +
+      '<button type="submit" class="pin-btn">' + copy.submit + '</button>' +
       '</div>' +
       '</form>' +
       '</div>';
@@ -82,7 +102,7 @@
 
   function openModal(job) {
     pending = job;
-    titleBox.textContent = job.label ? job.label + ' — PIN 입력' : 'PIN 입력';
+    titleBox.textContent = job.label ? job.label + ' — ' + copy.title : copy.title;
     input.value = '';
     errorBox.hidden = true;
     overlay.removeAttribute('hidden');
@@ -110,7 +130,7 @@
     if (!pending) return;
     var value = input.value;
     if (value.length !== PIN_LENGTH) {
-      errorBox.textContent = PIN_LENGTH + '자리 숫자를 입력하세요.';
+      errorBox.textContent = copy.length;
       errorBox.hidden = false;
       return;
     }
@@ -126,7 +146,7 @@
           closeModal();
           openTarget(job.url, job.target);
         } else {
-          errorBox.textContent = 'PIN이 올바르지 않습니다.';
+          errorBox.textContent = copy.invalid;
           errorBox.hidden = false;
           input.value = '';
           input.focus();
@@ -134,8 +154,7 @@
       },
       function () {
         /* crypto.subtle은 보안 컨텍스트(https 또는 localhost)에서만 동작한다 */
-        errorBox.textContent =
-          'PIN을 확인할 수 없습니다. https 주소로 접속해 주세요.';
+        errorBox.textContent = copy.unavailable;
         errorBox.hidden = false;
       }
     );

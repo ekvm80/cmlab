@@ -1,48 +1,25 @@
 /* Mobile nav toggle */
 document.addEventListener('DOMContentLoaded', function () {
   const toggle = document.querySelector('.nav-toggle');
-  const menu = document.querySelector('nav ul');
+  const menu = document.getElementById('site-menu');
   if (toggle && menu) {
     toggle.addEventListener('click', function () {
-      menu.classList.toggle('open');
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
     });
   }
-
-  /* Mark active page */
-  const path = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('nav a').forEach(function (a) {
-    const href = a.getAttribute('href');
-    if (href === path || (path === '' && href === 'index.html')) {
-      a.classList.add('active');
-    }
-  });
 });
 
-/* Language switch (EN / KO) — no-op on pages without .lang-switch */
-document.addEventListener('DOMContentLoaded', function () {
-  const buttons = document.querySelectorAll('.lang-switch button[data-set-lang]');
-  if (!buttons.length) return;
-
-  function apply(lang) {
-    document.documentElement.setAttribute('data-lang', lang);
-    document.documentElement.setAttribute('lang', lang);
-    buttons.forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-set-lang') === lang);
-    });
-    try { localStorage.setItem('cmlab-lang', lang); } catch (e) {}
+/* Preserve bookmarked training links from the previous language switch. */
+if (location.pathname.endsWith('/training.html')) {
+  const current = new URL(location.href);
+  const requested = current.searchParams.get('lang');
+  const alternate = document.querySelector('.site-language');
+  if (alternate && requested === alternate.hreflang) {
+    const destination = new URL(alternate.href);
+    current.searchParams.delete('lang');
+    destination.search = current.search;
+    destination.hash = current.hash;
+    location.replace(destination.href);
   }
-
-  /* precedence: ?lang= in the URL > stored preference > English */
-  let saved = new URLSearchParams(location.search).get('lang');
-  if (saved !== 'en' && saved !== 'ko') {
-    try { saved = localStorage.getItem('cmlab-lang'); } catch (e) { saved = null; }
-  }
-  if (saved !== 'en' && saved !== 'ko') { saved = 'en'; }  /* English is the default */
-  apply(saved);
-
-  buttons.forEach(function (b) {
-    b.addEventListener('click', function () {
-      apply(b.getAttribute('data-set-lang'));
-    });
-  });
-});
+}

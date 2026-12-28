@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications — Construction Materials Lab</title>
+  <link rel="stylesheet" href="../css/style.css?v=4">
+  <style>
+    .year-group { margin-bottom: 36px; }
+    .year-label {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      background: #edf1fa;
+      padding: 6px 16px;
+      border-left: 4px solid var(--blue-light);
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+    .filter-btn {
+      padding: 5px 14px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--white);
+      font-size: 0.83rem;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: all .15s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--blue-dark);
+      color: #fff;
+      border-color: var(--blue-dark);
+    }
+    .pub-date {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 8px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #f4f7fb;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      white-space: nowrap;
+      vertical-align: 1px;
+    }
+    #pub-count { color: var(--text-muted); font-size: 0.88rem; margin-bottom: 16px; }
+  </style>
+  <link rel="canonical" href="https://ekvm80.github.io/cmlab/en/publications.html">
+  <link rel="alternate" hreflang="ko" href="https://ekvm80.github.io/cmlab/publications.html">
+  <link rel="alternate" hreflang="en" href="https://ekvm80.github.io/cmlab/en/publications.html">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-text">
+        <span class="site-name">Construction Materials Lab</span>
+        <span class="site-sub">School of Architecture · Chonnam National University</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Main navigation"><ul id="site-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="professor.html">Professor</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a href="publications.html" class="active" aria-current="page">Publications</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="links.html">Links</a></li>
+      <li><a href="writing.html">Writing</a></li>
+      <li><a href="training.html">Training</a></li>
+    </ul></nav>
+    <a class="site-language" href="../publications.html" hreflang="ko" lang="ko">한국어</a>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1>Publications</h1>
+    <p>International journal papers, patents, books, and magazine articles</p>
+  </div>
+</div>
+
+<main>
+<section class="section">
+<div class="container">
+
+  <!-- Journal Stats -->
+  <div class="info-box jif-box" style="margin-bottom:24px">
+    <div class="jif-head">
+      <strong>Journal Impact Factors (2025 JCR)</strong>
+      <span class="jif-legend">IF = impact factor &nbsp;·&nbsp; % = rank position in the JCR category (lower is better)</span>
+    </div>
+    <div class="jif-grid">
+      <a class="jif" href="https://www.emerald.com/jadcr" target="_blank" rel="noopener" title="Advances in Cement Research — open journal homepage">
+        <span class="jif-name">Advances in Cement Research</span><span class="jif-if">2.3</span><span class="jif-rank">51.4%</span>
+      </a>
+      <a class="jif" href="https://onlinelibrary.wiley.com/journal/7074" target="_blank" rel="noopener" title="Advances in Civil Engineering — open journal homepage">
+        <span class="jif-name">Advances in Civil Engineering</span><span class="jif-if">1.8</span><span class="jif-rank">61.1%</span>
+      </a>
+      <a class="jif" href="http://www.techno-press.org/?journal=acc" target="_blank" rel="noopener" title="Advances in Concrete Construction — open journal homepage">
+        <span class="jif-name">Advances in Concrete Construction</span><span class="jif-if">1.7</span><span class="jif-rank">65.9%</span>
+      </a>
+      <a class="jif" href="https://journals.sagepub.com/home/ade" target="_blank" rel="noopener" title="Advances in Mechanical Engineering — open journal homepage">
+        <span class="jif-name">Advances in Mechanical Engineering</span><span class="jif-if">2.3</span><span class="jif-rank">49.2%</span>
+      </a>
+      <a class="jif" href="https://www.mdpi.com/journal/applsci" target="_blank" rel="noopener" title="Applied Sciences — open journal homepage">
+        <span class="jif-name">Applied Sciences</span><span class="jif-if">2.9</span><span class="jif-rank">30.6%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/building-and-environment" target="_blank" rel="noopener" title="Building and Environment — open journal homepage">
+        <span class="jif-name">Building and Environment</span><span class="jif-if">8.4</span><span class="jif-rank">6.0%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/case-studies-in-construction-materials" target="_blank" rel="noopener" title="Case Studies in Construction Materials — open journal homepage">
+        <span class="jif-name">Case Studies in Construction Materials</span><span class="jif-if">6.9</span><span class="jif-rank">9.1%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/cement-and-concrete-composites" target="_blank" rel="noopener" title="Cement & Concrete Composites — open journal homepage">
+        <span class="jif-name">Cement &amp; Concrete Composites</span><span class="jif-if">14.4</span><span class="jif-rank">0.5%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/cement-and-concrete-research" target="_blank" rel="noopener" title="Cement and Concrete Research — open journal homepage">
+        <span class="jif-name">Cement and Concrete Research</span><span class="jif-if">14.0</span><span class="jif-rank">1.4%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/ceramics-international" target="_blank" rel="noopener" title="Ceramics International — open journal homepage">
+        <span class="jif-name">Ceramics International</span><span class="jif-if">6.0</span><span class="jif-rank">7.4%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/composite-structures" target="_blank" rel="noopener" title="Composite Structures — open journal homepage">
+        <span class="jif-name">Composite Structures</span><span class="jif-if">7.8</span><span class="jif-rank">4.4%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/composites-communications" target="_blank" rel="noopener" title="Composites Communications — open journal homepage">
+        <span class="jif-name">Composites Communications</span><span class="jif-if">8.6</span><span class="jif-rank">15.7%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/composites-part-b-engineering" target="_blank" rel="noopener" title="Composites Part B: Engineering — open journal homepage">
+        <span class="jif-name">Composites Part B: Engineering</span><span class="jif-if">14.0</span><span class="jif-rank">0.3%</span>
+      </a>
+      <a class="jif" href="https://www.techscience.com/journal/CMES" target="_blank" rel="noopener" title="Computer Modeling in Engineering & Sciences — open journal homepage">
+        <span class="jif-name">Computer Modeling in Engineering &amp; Sciences</span><span class="jif-if">2.9</span><span class="jif-rank">23.0%</span>
+      </a>
+      <a class="jif" href="http://www.techno-press.org/?journal=cac" target="_blank" rel="noopener" title="Computers and Concrete — open journal homepage">
+        <span class="jif-name">Computers and Concrete</span><span class="jif-if">4.4</span><span class="jif-rank">17.6%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/construction-and-building-materials" target="_blank" rel="noopener" title="Construction and Building Materials — open journal homepage">
+        <span class="jif-name">Construction and Building Materials</span><span class="jif-if">8.9</span><span class="jif-rank">4.4%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/developments-in-the-built-environment" target="_blank" rel="noopener" title="Developments in the Built Environment — open journal homepage">
+        <span class="jif-name">Developments in the Built Environment</span><span class="jif-if">8.7</span><span class="jif-rank">4.9%</span>
+      </a>
+      <a class="jif" href="https://link.springer.com/journal/40069" target="_blank" rel="noopener" title="Int. J. Concrete Structures and Materials — open journal homepage">
+        <span class="jif-name">Int. J. Concrete Structures and Materials</span><span class="jif-if">4.6</span><span class="jif-rank">18.7%</span>
+      </a>
+      <a class="jif" href="https://www.jstage.jst.go.jp/browse/jact" target="_blank" rel="noopener" title="Journal of Advanced Concrete Technology — open journal homepage">
+        <span class="jif-name">Journal of Advanced Concrete Technology</span><span class="jif-if">2.2</span><span class="jif-rank">54.3%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/journal-of-advanced-research" target="_blank" rel="noopener" title="Journal of Advanced Research — open journal homepage">
+        <span class="jif-name">Journal of Advanced Research</span><span class="jif-if">17.1</span><span class="jif-rank">7.5%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/journal-of-building-engineering" target="_blank" rel="noopener" title="Journal of Building Engineering — open journal homepage">
+        <span class="jif-name">Journal of Building Engineering</span><span class="jif-if">8.1</span><span class="jif-rank">7.0%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/journal-of-cleaner-production" target="_blank" rel="noopener" title="Journal of Cleaner Production — open journal homepage">
+        <span class="jif-name">Journal of Cleaner Production</span><span class="jif-if">10.7</span><span class="jif-rank">6.7%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/journal-of-co2-utilization" target="_blank" rel="noopener" title="Journal of CO₂ Utilization — open journal homepage">
+        <span class="jif-name">Journal of CO₂ Utilization</span><span class="jif-if">8.6</span><span class="jif-rank">13.9%</span>
+      </a>
+      <a class="jif" href="https://ascelibrary.org/journal/jccee5" target="_blank" rel="noopener" title="Journal of Computing in Civil Engineering — open journal homepage">
+        <span class="jif-name">Journal of Computing in Civil Engineering</span><span class="jif-if">5.8</span><span class="jif-rank">12.2%</span>
+      </a>
+      <a class="jif" href="https://ascelibrary.org/journal/jmcee7" target="_blank" rel="noopener" title="Journal of Materials in Civil Engineering — open journal homepage">
+        <span class="jif-name">Journal of Materials in Civil Engineering</span><span class="jif-if">3.2</span><span class="jif-rank">35.1%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/journal-of-materials-research-and-technology" target="_blank" rel="noopener" title="Journal of Materials Research and Technology — open journal homepage">
+        <span class="jif-name">Journal of Materials Research and Technology</span><span class="jif-if">7.3</span><span class="jif-rank">9.8%</span>
+      </a>
+      <a class="jif" href="https://link.springer.com/journal/10921" target="_blank" rel="noopener" title="Journal of Nondestructive Evaluation — open journal homepage">
+        <span class="jif-name">Journal of Nondestructive Evaluation</span><span class="jif-if">3.0</span><span class="jif-rank">31.1%</span>
+      </a>
+      <a class="jif" href="https://www.tandfonline.com/journals/tstr20" target="_blank" rel="noopener" title="Journal of Structural Integrity and Maintenance — open journal homepage">
+        <span class="jif-name">Journal of Structural Integrity and Maintenance</span><span class="jif-if">4.6</span><span class="jif-rank">22.0%</span>
+      </a>
+      <a class="jif" href="https://www.tandfonline.com/journals/tscm20" target="_blank" rel="noopener" title="Journal of Sustainable Cement-Based Materials — open journal homepage">
+        <span class="jif-name">Journal of Sustainable Cement-Based Materials</span><span class="jif-if">3.6</span><span class="jif-rank">27.4%</span>
+      </a>
+      <a class="jif" href="https://www.emerald.com/jmacr" target="_blank" rel="noopener" title="Magazine of Concrete Research — open journal homepage">
+        <span class="jif-name">Magazine of Concrete Research</span><span class="jif-if">2.3</span><span class="jif-rank">51.4%</span>
+      </a>
+      <a class="jif" href="https://www.mdpi.com/journal/materials" target="_blank" rel="noopener" title="Materials — open journal homepage">
+        <span class="jif-name">Materials</span><span class="jif-if">3.7</span><span class="jif-rank">25.3%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/materials-and-design" target="_blank" rel="noopener" title="Materials & Design — open journal homepage">
+        <span class="jif-name">Materials &amp; Design</span><span class="jif-if">8.2</span><span class="jif-rank">20.4%</span>
+      </a>
+      <a class="jif" href="https://link.springer.com/journal/11527" target="_blank" rel="noopener" title="Materials and Structures — open journal homepage">
+        <span class="jif-name">Materials and Structures</span><span class="jif-if">3.9</span><span class="jif-rank">23.6%</span>
+      </a>
+      <a class="jif" href="https://iopscience.iop.org/journal/2053-1591" target="_blank" rel="noopener" title="Materials Research Express — open journal homepage">
+        <span class="jif-name">Materials Research Express</span><span class="jif-if">2.5</span><span class="jif-rank">67.7%</span>
+      </a>
+      <a class="jif" href="https://www.mdpi.com/journal/polymers" target="_blank" rel="noopener" title="Polymers — open journal homepage">
+        <span class="jif-name">Polymers</span><span class="jif-if">5.8</span><span class="jif-rank">18.2%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/resources-conservation-and-recycling" target="_blank" rel="noopener" title="Resources Conservation and Recycling — open journal homepage">
+        <span class="jif-name">Resources Conservation and Recycling</span><span class="jif-if">10.4</span><span class="jif-rank">7.2%</span>
+      </a>
+      <a class="jif" href="https://www.mdpi.com/journal/sensors" target="_blank" rel="noopener" title="Sensors — open journal homepage">
+        <span class="jif-name">Sensors</span><span class="jif-if">4.0</span><span class="jif-rank">29.0%</span>
+      </a>
+      <a class="jif" href="http://www.techno-press.org/?journal=sem" target="_blank" rel="noopener" title="Structural Engineering and Mechanics — open journal homepage">
+        <span class="jif-name">Structural Engineering and Mechanics</span><span class="jif-if">3.2</span><span class="jif-rank">31.8%</span>
+      </a>
+      <a class="jif" href="https://www.tandfonline.com/journals/nsie20" target="_blank" rel="noopener" title="Structure and Infrastructure Engineering — open journal homepage">
+        <span class="jif-name">Structure and Infrastructure Engineering</span><span class="jif-if">3.1</span><span class="jif-rank">37.8%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/structures" target="_blank" rel="noopener" title="Structures — open journal homepage">
+        <span class="jif-name">Structures</span><span class="jif-if">4.9</span><span class="jif-rank">18.4%</span>
+      </a>
+      <a class="jif" href="https://www.mdpi.com/journal/sustainability" target="_blank" rel="noopener" title="Sustainability — open journal homepage">
+        <span class="jif-name">Sustainability</span><span class="jif-if">4.1</span><span class="jif-rank">34.4%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/sustainable-cities-and-society" target="_blank" rel="noopener" title="Sustainable Cities and Society — open journal homepage">
+        <span class="jif-name">Sustainable Cities and Society</span><span class="jif-if">13.3</span><span class="jif-rank">2.4%</span>
+      </a>
+      <a class="jif" href="https://www.sciencedirect.com/journal/sustainable-materials-and-technologies" target="_blank" rel="noopener" title="Sustainable Materials and Technologies — open journal homepage">
+        <span class="jif-name">Sustainable Materials and Technologies</span><span class="jif-if">9.7</span><span class="jif-rank">16.4%</span>
+      </a>
+    </div>
+  </div>
+
+  <h2 class="section-title">International Journal Papers</h2>
+
+  <!-- 2026 -->
+  <div class="year-group">
+    <div class="year-label">2026</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">
+        Quang-Hiếu Lương, Phuong Hoang Nguyen, Se-Eon Park, Yun Yong Kim, Huy Hoang Nguyen*, Bang Yeon Lee* (2026)
+        <span class="pub-title">Ultra-high tensile ductility up to 16.4% in lightweight, ambient-cured geopolymer composites at PE fiber contents of 0.5-1.5 vol%</span>,
+        <span class="pub-journal">Developments in the Built Environment</span>, 28, 101095, 1–14.
+        <a href="https://doi.org/10.1016/j.dibe.2026.101095" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2026-12</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Quang-Hiếu Lương, Huy Hoang Nguyen, Phuong Hoang Nguyen, Se-Eon Park, Hanh Nguyen-Cong, Young-Sang Kim, Taehwan Kim, Bang Yeon Lee* (2026)
+        <span class="pub-title">Synergistic enhancement of thermal and mechanical properties in alkali-activated slag composites through silicon carbide-induced densification</span>,
+        <span class="pub-journal">Construction and Building Materials</span>, 544, 148304.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2026.148304" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2026-10</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Huy Hoang Nguyen, Quang-Hiếu Lương, Phuong Hoang Nguyen, Youngsang Kim, Bang Yeon Lee* (2026)
+        <span class="pub-title">Ice-cooled ultra-high performance engineered geopolymer composites for ambient temperature curing: Formulation, properties, and microscale investigation</span>,
+        <span class="pub-journal">Developments in the Built Environment</span>, 27, 100972, 1–12.
+        <a href="https://doi.org/10.1016/j.dibe.2026.100972" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2026-10</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Jaewon Lee, Se-Eon Park, Hyeongki Kim, Young-sang Kim, Bang Yeon Lee* (2026)
+        <span class="pub-title">Contrasting effects of nanobubble water on the tensile behavior of PE-AAS and PBO-OPC composite systems</span>,
+        <span class="pub-journal">Advances in Concrete Construction</span>, 22(3), 293–308.
+        <a href="https://doi.org/10.12989/acc.2026.22.3.01" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2026-09</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Phương Hoàng Nguyễn, Huy Hoàng Nguyễn, Quang-Hiếu Lương, Youngsang Kim, Bang Yeon Lee* (2026)
+        <span class="pub-title">Ambient temperature curing-stimulated one-part engineered geopolymer composites with extremely high ductility and low thermal conductivity</span>,
+        <span class="pub-journal">ASCE Journal of Materials in Civil Engineering</span>, 38(4), 04026063.
+        <a href="https://doi.org/10.1061/JMCEE7.MTENG-22099" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2026-04</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Phuong Hoang Nguyen, Huy Hoang Nguyen, Quang-Hiếu Lương, Se-Eon Park, Hyeongki Kim, Bang Yeon Lee* (2026)
+        <span class="pub-title">Combined effect of hybrid PE-PBO fiber reinforcement on the mechanical properties of lightweight fly ash-slag-based engineered geopolymer composites at ambient temperature and after exposure to elevated temperatures</span>,
+        <span class="pub-journal">Developments in the Built Environment</span>, 26, 100938.
+        <a href="https://doi.org/10.1016/j.dibe.2026.100938" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2026-04</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2025 -->
+  <div class="year-group">
+    <div class="year-label">2025</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">
+        Su-Tae Kang*, Nilam Adsul, Bang Yeon Lee (2025)
+        <span class="pub-title">Structural Behaviour of Slab-on-Grade Constructed Using High-Ductility Fiber-Reinforced Cement Composite: Experimental and Analytical Investigation</span>,
+        <span class="pub-journal">Fibers</span>, 13(10), 133.
+        <a href="https://doi.org/10.3390/fib13100133" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2025-09-29</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Se-Eon Park, Eunyoung Hwang, Jeong-Il Choi, Bang Yeon Lee* (2025)
+        <span class="pub-title">High impact resistance with less material: a comparative study of Kagome truss and conventional rebar in concrete panels</span>,
+        <span class="pub-journal">Developments in the Built Environment</span>, 23, 100741.
+        <a href="https://doi.org/10.1016/j.dibe.2025.100741" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2025-10</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Eunyoung Hwang, Se-Eon Park, Youngsang Kim, Huy Hoàng Nguyễn, Bang Yeon Lee* (2025)
+        <span class="pub-title">From textile waste to high-performance composites: investigating the role of selvage fibers in engineered cementitious composites</span>,
+        <span class="pub-journal">Journal of Building Engineering</span>, 108, 112964.
+        <a href="https://doi.org/10.1016/j.jobe.2025.112964" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2025-08</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Huu-Ba Dinh, Hanh Nguyen-Cong, Bang Yeon Lee, Young-Sang Kim* (2025)
+        <span class="pub-title">Thermal and economic benefits of a coil-column ground heat exchanger with recycled concrete backfill in horizontal ground source heat pump applications</span>,
+        <span class="pub-journal">Case Studies in Thermal Engineering</span>, 72, 106344.
+        <a href="https://doi.org/10.1016/j.csite.2025.106344" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2025-08</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Quang-Hiếu Lương, Huy Hoàng Nguyễn, Phương Hoàng Nguyễn, Se-Eon Park, Youngsang Kim, Bang Yeon Lee* (2025)
+        <span class="pub-title">Achieving ultra-ductility exceeding 13% and cost efficiency with rubberized alkali-activated slag-based cement-free composites</span>,
+        <span class="pub-journal">Developments in the Built Environment</span>, 22, 100677.
+        <a href="https://doi.org/10.1016/j.dibe.2025.100677" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2025-04</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Abel Shiferaw Alemu, Gebremicael Liyew, Bang Yeon Lee, Hyeong-Ki Kim* (2025)
+        <span class="pub-title">Effect of self-healing of cracks in chloride ion diffusion and corrosion of engineered cementitious composites</span>,
+        <span class="pub-journal">Journal of Materials Research and Technology</span>, 35, 1054–1071.
+        <a href="https://doi.org/10.1016/j.jmrt.2025.01.037" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2025-03</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Se-Eon Park, Huy Hoàng Nguyễn, Yun Yong Kim, Youngsang Kim, Bang Yeon Lee* (2025)
+        <span class="pub-title">Length effects of PE-based selvage fibers on fresh, fiber dispersion, and tensile properties of engineered cementitious composites</span>,
+        <span class="pub-journal">Journal of Sustainable Cement-Based Materials</span>, 14(2), 327–337.
+        <a href="https://doi.org/10.1080/21650373.2024.2441432" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2024-12-17</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2024 -->
+  <div class="year-group">
+    <div class="year-label">2024</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">
+        Kangyoon Kim, Sanghoon Kim*, Hyunho Shin*, Bangyeon Lee*, Daesung Kim, Min Kuk Choi, Yongwon Ju (2024)
+        <span class="pub-title">A method of measuring the pressure-volume relationship of mortar using a thick-walled cylinder</span>,
+        <span class="pub-journal">Case Studies in Construction Materials</span>, 21, e04007.
+        <a href="https://doi.org/10.1016/j.cscm.2024.e04007" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2024-12</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Huy Hoàng Nguyễn, Phương Hoàng Nguyễn, Quang-Hiếu Lương, Se-Eon Park, Youngsang Kim, Bang Yeon Lee* (2024)
+        <span class="pub-title">Crack-healing of cost-effective engineered cementitious composites reinforced by recycled selvage fiber</span>,
+        <span class="pub-journal">Cement and Concrete Composites</span>, 154, 105776.
+        <a href="https://doi.org/10.1016/j.cemconcomp.2024.105776" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2024-11</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Phương Hoàng Nguyễn, Se-Eon Park, Huy Hoàng Nguyễn, Youngsang Kim, Bang Yeon Lee* (2024)
+        <span class="pub-title">Influential factor analysis of slag-based engineered cementitious composites using Taguchi robust method</span>,
+        <span class="pub-journal">Journal of Structural Integrity and Maintenance</span>, 9(1), 2317529.
+        <a href="https://doi.org/10.1080/24705314.2024.2317529" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2024-01-02</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2023 -->
+  <div class="year-group">
+    <div class="year-label">2023</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">
+        Jiehong Li, Ailar Hajimohammadi*, Yang Yu, Bang Yeon Lee, Taehwan Kim (2023)
+        <span class="pub-title">Mechanism of PVA fibre influence in foam concrete: from macroscopic to microscopic view</span>,
+        <span class="pub-journal">Journal of Materials in Civil Engineering (ASCE)</span>, 35(12), 04023447.
+        <a href="https://doi.org/10.1061/JMCEE7.MTENG-16124" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-12</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Huy Hoàng Nguyễn, Quang-Hiếu Lương, Phương Hoàng Nguyễn, Hyeong-Ki Kim, Youngsang Kim, Bang Yeon Lee* (2023)
+        <span class="pub-title">Micromechanical and mineralogy analyses on extremely ductile engineered geopolymer composites with different activator pretreatments</span>,
+        <span class="pub-journal">Journal of Building Engineering</span>, 80, 108093.
+        <a href="https://doi.org/10.1016/j.jobe.2023.108093" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-12</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Huy Hoàng Nguyễn, Phương Hoàng Nguyễn, Quang Hiếu Lương, Weina Meng, Bang Yeon Lee* (2023)
+        <span class="pub-title">Mechanical and autogenous healing properties of high-strength and ultra-ductility engineered geopolymer composites reinforced by PE-PVA hybrid fibers</span>,
+        <span class="pub-journal">Cement and Concrete Composites</span>, 142, 105155.
+        <a href="https://doi.org/10.1016/j.cemconcomp.2023.105155" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-09</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Abel Shiferaw Alemu, Jeong-Il Choi, Huy Hoàng Nguyễn, Seongcheol Choi, Jung-Il Suh, Bang Yeon Lee*, Hyeong-Ki Kim* (2023)
+        <span class="pub-title">On crack healing in fiber-reinforced cementitious composites incorporating mineral-based healing agent and superabsorbent polymer</span>,
+        <span class="pub-journal">Cement and Concrete Composites</span>, 141, 105111.
+        <a href="https://doi.org/10.1016/j.cemconcomp.2023.105111" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-08</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Se-Eon Park, Jeong-Il Choi, Huy Hoàng Nguyễn, Quang-Hiếu Lương, Phương Hoàng Nguyễn, Bang Yeon Lee* (2023)
+        <span class="pub-title">Cementless ultra-ductile composites reinforced by polyethylene-based short selvedge fibers for sustainable and resilient infrastructure</span>,
+        <span class="pub-journal">Journal of Building Engineering</span>, 68, 106198.
+        <a href="https://doi.org/10.1016/j.jobe.2023.106198" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-06</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Phương Hoàng Nguyễn, Huy Hoàng Nguyễn, Quang-Hiếu Lương, John Bolander, Bang Yeon Lee* (2023)
+        <span class="pub-title">Optimization of fly ash-based polyethylene fiber-reinforced engineered cement-free composites with low-density and ultra-ductility using Taguchi robust design method</span>,
+        <span class="pub-journal">Journal of Building Engineering</span>, 66, 105946.
+        <a href="https://doi.org/10.1016/j.jobe.2023.105946" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-05</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Quang-Hiếu Lương, Huy Hoàng Nguyễn, Phương Hoàng Nguyễn, Su-Tae Kang, Bang Yeon Lee* (2023)
+        <span class="pub-title">Extremely-ductile alkali-activated slag-based composite with a tensile strain capacity up to 22%</span>,
+        <span class="pub-journal">Ceramics International</span>, 49(8), 12069–12078.
+        <a href="https://doi.org/10.1016/j.ceramint.2022.12.057" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-04</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Se-Eon Park, Jeong-Il Choi, Sungho Lee, Eung-Sam Kim, Bong-Kee Lee, Bang Yeon Lee* (2023)
+        <span class="pub-title">Surface Properties of Concrete and Bonding Strength of Pine Resin-based Adhesives to Concrete Surfaces</span>,
+        <span class="pub-journal">Advances in Civil Engineering</span>, 2023, 8829409.
+        <a href="https://doi.org/10.1155/2023/8829409" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2023-02-08</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2022 -->
+  <div class="year-group">
+    <div class="year-label">2022</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">
+        Jeong-Il Choi, Se-Eon Park, Yun Yong Kim, Bang Yeon Lee* (2022)
+        <span class="pub-title">Flexural behavior of composite beams of Kagome truss and fiber-reinforced cementitious composites</span>,
+        <span class="pub-journal">Construction and Building Materials</span>, 361, 129653.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2022.129653" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2022-12</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Jeong-Il Choi, Se-Eon Park, YoungMin Kim, Kanghyeok Yang, Yun Yong Kim, Bang Yeon Lee* (2022)
+        <span class="pub-title">Highly ductile behavior and sustainability of engineered cementitious composites reinforced by PE based selvage fibers</span>,
+        <span class="pub-journal">Cement and Concrete Composites</span>, 104729.
+        <a href="https://doi.org/10.1016/j.cemconcomp.2022.104729" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2022-11</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Sam Rajadurai Rajagopalan, Bang-Yeon Lee, Su-Tae Kang* (2022)
+        <span class="pub-title">Prediction of the Rheological Properties of Fresh Cementitious Suspensions Considering Microstructural Parameters</span>,
+        <span class="pub-journal">Materials</span>, 15(20), 7044.
+        <a href="https://doi.org/10.3390/ma15207044" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2022-10-11</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Se-Eon Park, Huy Hoàng Nguyễn, Jeong-Il Choi, Bang Yeon Lee, Yun Yong Kim* (2022)
+        <span class="pub-title">Comparison of mechanical and crack-healing properties of PE-PVA hybrid fiber-reinforced SHCCs in natural and underwater conditions</span>,
+        <span class="pub-journal">Materials</span>, 15(18), 6339.
+        <a href="https://doi.org/10.3390/ma15186339" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2022-09-13</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Jeong-Il Choi, Se-Eon Park, Huy Hoàng Nguyễn, Yun Lee, Bang Yeon Lee* (2022)
+        <span class="pub-title">Resistance of hybrid layered composite panels composed of fiber-reinforced cementitious composites against high-velocity projectile impact</span>,
+        <span class="pub-journal">Composite Structures</span>, 281, 114993.
+        <a href="https://doi.org/10.1016/j.compstruct.2021.114993" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2022-02</span>
+      </li>
+      <li class="pub-item" data-n="•">
+        Abel Shiferaw Alemu, Bang Yeon Lee, Solmoi Park, Hyeong-Ki Kim* (2022)
+        <span class="pub-title">Self-healing of ordinary and slag cement binder systems incorporating circulating fluidized bed combustion bottom ash</span>,
+        <span class="pub-journal">Construction and Building Materials</span>, 314, 125571.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2021.125571" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2022-01</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2021 -->
+  <div class="year-group">
+    <div class="year-label">2021</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Huy Hoàng Nguyễn, Se-Eon Park, Ravi Ranade, Bang Yeon Lee* (2021) <span class="pub-title">Effects of fiber hybridization on mechanical properties and autogenous healing of alkali-activated slag-based composites</span>, <span class="pub-journal">Construction and Building Materials</span>, 310, 125280. <a href="https://doi.org/10.1016/j.conbuildmat.2021.125280" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-12</span>
+      </li>
+      <li class="pub-item" data-n="•">Huy Hoàng Nguyễn, Quang-Hiếu Lương, Jeong-Il Choi, Ravi Ranade, Victor C. Li, Bang Yeon Lee* (2021) <span class="pub-title">Ultra-ductile behavior of fly ash-based engineered geopolymer composites with a tensile strain capacity up to 13.7%</span>, <span class="pub-journal">Cement and Concrete Composites</span>, 122, 104133. <a href="https://doi.org/10.1016/j.cemconcomp.2021.104133" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-09</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Huy Hoàng Nguyễn, Sang Lyul Cha, Mo Li, Bang Yeon Lee* (2021) <span class="pub-title">Composite properties of calcium-based alkali-activated slag composites reinforced by different types of polyethylene fibers and micromechanical analysis</span>, <span class="pub-journal">Construction and Building Materials</span>, 273, 121760. <a href="https://doi.org/10.1016/j.conbuildmat.2020.121760" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-03</span>
+      </li>
+      <li class="pub-item" data-n="•">Quang-Hiếu Lương, Huy Hoàng Nguyễn, Jeong-Il Choi, Hyeong-Ki Kim, Bang Yeon Lee* (2021) <span class="pub-title">Effects of crumb rubber particles on mechanical properties and sustainability of ultra-high-ductile slag-based composites</span>, <span class="pub-journal">Construction and Building Materials</span>, 272, 121959. <a href="https://doi.org/10.1016/j.conbuildmat.2020.121959" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-02</span>
+      </li>
+      <li class="pub-item" data-n="•">Jung-Hwan Hyun, Jin-Wook Bang, Bang-Yeon Lee, Yun-Yong Kim* (2021) <span class="pub-title">Effects of the Replacement Length of concrete with ECC on the Cyclic Behavior of Reinforced Concrete Columns</span>, <span class="pub-journal">Materials</span>, 14(13), 3542. <a href="https://doi.org/10.3390/ma14133542" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-06-25</span>
+      </li>
+      <li class="pub-item" data-n="•">Van Ha Mac, Jungwon Huh*, Nhu Son Doan, Bang Yeon Lee, Achintya Haldar (2021) <span class="pub-title">Comprehensive study on identification of deck and soffit defects in concrete bridge decks through thermographic investigation</span>, <span class="pub-journal">Construction and Building Materials</span>, 303, 124452. <a href="https://doi.org/10.1016/j.conbuildmat.2021.124452" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-10</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Se-Eon Park, Sang-Kyu Lee, Gyu-Yong Kim, Jae-Seung Hwang, Bang Yeon Lee* (2021) <span class="pub-title">Impact resistant properties of Kagome truss reinforced composite panels</span>, <span class="pub-journal">Advances in Concrete Construction</span>, 12(5), 391–398. <a href="https://doi.org/10.12989/acc.2021.12.5.391" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2021-11</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2020 -->
+  <div class="year-group">
+    <div class="year-label">2020</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Huy Hoàng Nguyễn, Jeong-Il Choi, Se-Eon Park, Sang Lyul Cha, Jungwon Huh, Bang Yeon Lee* (2020) <span class="pub-title">Autogenous healing of high strength engineered cementitious composites (ECC) using calcium-containing binders</span>, <span class="pub-journal">Construction and Building Materials</span>, 265, 120857. <a href="https://doi.org/10.1016/j.conbuildmat.2020.120857" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2020-12</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Sang-Min Jeon, Chang Geun Cho, Hyeong-Ki Kim* (2020) <span class="pub-title">Evaluation of time to shrinkage-induced crack initiation in OPC and slag cement matrices incorporating circulating fluidized bed combustion bottom ash</span>, <span class="pub-journal">Construction and Building Materials</span>, 257, 119507. <a href="https://doi.org/10.1016/j.conbuildmat.2020.119507" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2020-10</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Hyeong-Ki Kim, Bang Yeon Lee* (2020) <span class="pub-title">Mechanical and fiber-bridging behavior of slag-based composite with high tensile ductility</span>, <span class="pub-journal">Applied Sciences</span>, 10(12), 4300. <a href="https://doi.org/10.3390/app10124300" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2020-06-23</span>
+      </li>
+      <li class="pub-item" data-n="•">Van Ha Mac, Jungwon Huh*, Nhu Son Doan, Geunock Shin, Bang Yeon Lee (2020) <span class="pub-title">Thermography-based Deterioration Detection in Concrete Bridge Girders</span>, <span class="pub-journal">Sensors</span>, 20(11), 3263. <a href="https://doi.org/10.3390/s20113263" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2020-06-08</span>
+      </li>
+      <li class="pub-item" data-n="•">Hyo Kyoung Lee, Sang-Min Jeon, Bang Yeon Lee, Hyeong-Ki Kim* (2020) <span class="pub-title">Use of circulating fluidized bed combustion bottom ash as a secondary activator in high-volume slag cement</span>, <span class="pub-journal">Construction and Building Materials</span>, 234, 117240. <a href="https://doi.org/10.1016/j.conbuildmat.2019.117240" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2020-02</span>
+      </li>
+      <li class="pub-item" data-n="•">Jin-Wook Bang, Bang Yeon Lee, Yun Yong Kim* (2020) <span class="pub-title">Flexural and shear behavior of large diameter PHC pile reinforced by rebar and infilled concrete</span>, <span class="pub-journal">Computers and Concrete</span>, 25(1), 75–81. <a href="https://doi.org/10.12989/cac.2020.25.1.075" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2020-01</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2019 -->
+  <div class="year-group">
+    <div class="year-label">2019</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Huy Hoàng Nguyễn, Jeong-Il Choi, Hyeong-Ki Kim, Bang Yeon Lee* (2019) <span class="pub-title">Mechanical properties and self-healing capacity of eco-friendly ultra-high ductile fiber-reinforced slag-based composites</span>, <span class="pub-journal">Composite Structures</span>, 229, 111401. <a href="https://doi.org/10.1016/j.compstruct.2019.111401" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2019-12</span>
+      </li>
+      <li class="pub-item" data-n="•">Huy Hoàng Nguyễn, Jeong-Il Choi, Hyeong-Ki Kim, Bang Yeon Lee* (2019) <span class="pub-title">Effects of the type of activator on the self-healing ability of fiber-reinforced alkali-activated slag-based composites at an early age</span>, <span class="pub-journal">Construction and Building Materials</span>, 224, 980–994. <a href="https://doi.org/10.1016/j.conbuildmat.2019.07.113" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2019-11</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Se-Eon Park, Huy Hoàng Nguyễn, Sang Lyul Cha, Bang Yeon Lee* (2019) <span class="pub-title">Strain-hardening and high-ductile behavior of alkali-activated slag-based composites with added zirconia silica fume</span>, <span class="pub-journal">Materials</span>, 12(21), 3523. <a href="https://doi.org/10.3390/ma12213523" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2019-10-27</span>
+      </li>
+      <li class="pub-item" data-n="•">Ju-Seong Jung, Bang Yeon Lee, Kang Seok Lee* (2019) <span class="pub-title">Experimental study on the structural performance degradation of corrosion-damaged reinforced concrete beams</span>, <span class="pub-journal">Advances in Civil Engineering</span>, 2019, 9562574, 1–14. <a href="https://doi.org/10.1155/2019/9562574" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2019-01</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Se-Eon Park, Su-Tae Kang, Bang Yeon Lee* (2019) <span class="pub-title">Effects of aging on the tensile properties of polyethylene fiber-reinforced alkali-activated slag-based composite</span>, <span class="pub-journal">Advances in Materials Science and Engineering</span>, 7573635, 1–8. <a href="https://doi.org/10.1155/2017/7573635" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2019-08-27</span>
+      </li>
+      <li class="pub-item" data-n="•">Su-Tae Kang, Jae Hong Kim, Bang Yeon Lee* (2019) <span class="pub-title">Effects of Water Reducing Admixture on Rheological Properties, Fiber Distribution, and Mechanical Behavior of UHPFRC</span>, <span class="pub-journal">Applied Sciences</span>, 9(1), 29. <a href="https://doi.org/10.3390/app9010029" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-12-22</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2018 -->
+  <div class="year-group">
+    <div class="year-label">2018</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Gyu-Yong Kim, Jeong-Il Choi, Se-Eon Park, Hongseop Kim, Yun Lee, Bang Yeon Lee* (2018) <span class="pub-title">Response of UHPFRC and HDFRC under static and high-velocity projectile impact loads</span>, <span class="pub-journal">Construction and Building Materials</span>, 188, 399–408. <a href="https://doi.org/10.1016/j.conbuildmat.2018.08.135" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-11</span>
+      </li>
+      <li class="pub-item" data-n="•">Kang Seok Lee, Jeong-Il Choi, Se Eon Park, Jae-Seung Hwang, Bang Yeon Lee* (2018) <span class="pub-title">Damping property of prepacked concrete incorporating coarse aggregates coated with polyurethane</span>, <span class="pub-journal">Cement and Concrete Composites</span>, 93, 301–308. <a href="https://doi.org/10.1016/j.cemconcomp.2018.06.018" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-10</span>
+      </li>
+      <li class="pub-item" data-n="•">Quang Huy Tran, Jungwon Huh*, Choonghyun Kang, Bang Yeon Lee, In-Tae Kim, Jin-Hee Ahn (2018) <span class="pub-title">Detectability of subsurface defects with different width-to-depth ratios in concrete structures using impulse thermography</span>, <span class="pub-journal">Journal of Nondestructive Evaluation</span>, 37:32, 1–11. <a href="https://doi.org/10.1007/s10921-018-0489-x" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-04-30</span>
+      </li>
+      <li class="pub-item" data-n="•">Seung-Jun Kwon, Jeong-Il Choi, Huy Hoàng Nguyễn, Bang Yeon Lee* (2018) <span class="pub-title">Tensile strain-hardening behaviors and crack patterns of slag-based fiber-reinforced composites</span>, <span class="pub-journal">Computers and Concrete</span>, 21(3), 231–237. <a href="https://doi.org/10.12989/cac.2018.21.3.231" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-03</span>
+      </li>
+      <li class="pub-item" data-n="•">Huy Hoàng Nguyễn, Jeong-Il Choi, Keum-Il Song, Jin-Kyu Song, Jungwon Huh, Bang Yeon Lee* (2018) <span class="pub-title">Self-healing properties of cement-based and alkali-activated slag-based fiber-reinforced composites</span>, <span class="pub-journal">Construction and Building Materials</span>, 165, 801–811. <a href="https://doi.org/10.1016/j.conbuildmat.2018.01.023" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-03</span>
+      </li>
+      <li class="pub-item" data-n="•">Selamu Yihune Abatea, Keum-Il Song, Jin-Kyu Song, Bang Yeon Lee, Hyeong-Ki Kim* (2018) <span class="pub-title">Internal curing effect of raw and carbonated recycled aggregate on the properties of high-strength slag-cement mortar</span>, <span class="pub-journal">Construction and Building Materials</span>, 165, 64–71. <a href="https://doi.org/10.1016/j.conbuildmat.2018.01.035" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-03</span>
+      </li>
+      <li class="pub-item" data-n="•">Jung Hwan Hyun, Bang Yeon Lee, Yun Yong Kim* (2018) <span class="pub-title">Composite properties and micromechanical analysis of highly ductile cement composite incorporating limestone powder</span>, <span class="pub-journal">Applied Sciences</span>, 8(2), 151, 1–10. <a href="https://doi.org/10.3390/app8020151" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2018-01-23</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2017 -->
+  <div class="year-group">
+    <div class="year-label">2017</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Yun Lee, Yun Yong Kim, Bang Yeon Lee* (2017) <span class="pub-title">Image-processing technique to detect carbonation regions of concrete sprayed with a phenolphthalein solution</span>, <span class="pub-journal">Construction and Building Materials</span>, 154, 451–461. <a href="https://doi.org/10.1016/j.conbuildmat.2017.07.205" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-11</span>
+      </li>
+      <li class="pub-item" data-n="•">Sukhoon Pyo, Hyeong-Ki Kim, Bang Yeon Lee* (2017) <span class="pub-title">Effects of coarser fine aggregate on tensile properties of ultra high performance concrete</span>, <span class="pub-journal">Cement and Concrete Composites</span>, 84, 28–35. <a href="https://doi.org/10.1016/j.cemconcomp.2017.08.014" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-11</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Mohamed A. Ismail, Hyeok-Jung Kim, Sung-Won Yoo, Seung-Jun Kwon* (2017) <span class="pub-title">Numerical technique for chloride ingress with cover concrete property and time effect</span>, <span class="pub-journal">Computers and Concrete</span>, 20(2), 185–196. <a href="http://doi.org/10.12989/cac.2017.20.2.185" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-08</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Seung-Yup Jang, Seung-Jun Kwon, Bang Yeon Lee* (2017) <span class="pub-title">Tensile behavior and cracking pattern of an ultra-high performance mortar reinforced by polyethylene fiber</span>, <span class="pub-journal">Advances in Materials Science and Engineering</span>, 2017, 5383982, 1–10. <a href="https://doi.org/10.1155/2017/5383982" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-08-02</span>
+      </li>
+      <li class="pub-item" data-n="•">Kang-Seok Lee, Jeong-Il Choi, Sang-Koo Kim, Bong-Kee Lee, Jae-Seung Hwang, Bang Yeon Lee* (2017) <span class="pub-title">Damping and mechanical properties of composite composed of polyurethane matrix and preplaced aggregates</span>, <span class="pub-journal">Construction and Building Materials</span>, 145, 68–75. <a href="http://doi.org/10.1016/j.conbuildmat.2017.03.233" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-08</span>
+      </li>
+      <li class="pub-item" data-n="•">Jae-Min Kim, Chul-Min Kim, Song-Yi Choi, Bang Yeon Lee* (2017) <span class="pub-title">Enhanced strain measurement range of an FBG sensor embedded in seven-wire steel strands</span>, <span class="pub-journal">Sensors</span>, 17(1), 1654, 1–12. <a href="https://doi.org/10.3390/s17071654" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-07-18</span>
+      </li>
+      <li class="pub-item" data-n="•">Yun Lee, Jeong-Il Choi, Hyeong-Ki Kim, Bang Yeon Lee* (2017) <span class="pub-title">Effects of a defoamer on the compressive strength and tensile behavior of alkali-activated slag-based cementless composite reinforced by polyethylene fiber</span>, <span class="pub-journal">Composite Structures</span>, 172, 166–172. <a href="http://dx.doi.org/10.1016/j.compstruct.2017.03.095" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-07</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Mohamed Ismail, Hwa-Sung Ryu, K.T. Koh, Seung-Jun Kwon* (2017) <span class="pub-title">Corrosion and strength behaviors in prestressed tendon under various tensile stress and impressed current conditions</span>, <span class="pub-journal">Advances in Materials Science and Engineering</span>, 2017, 8575816, 1–7.
+        <a href="https://doi.org/10.1155/2017/8575816" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-05-23</span>
+      </li>
+      <li class="pub-item" data-n="•">Keun-Hyek Yang, Jitendra Kumar Singh, Bang-Yeon Lee, Seung-Jun Kwon* (2017) <span class="pub-title">Simple Technique for Tracking Chloride Penetration in Concrete Based on the Crack Shape and Width under Steady-State Conditions</span>, <span class="pub-journal">Sustainability</span>, 9, 282, 1–14.
+        <a href="https://doi.org/10.3390/su9020282" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2017-02-15</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2016 -->
+  <div class="year-group">
+    <div class="year-label">2016</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Myoung Sung Choi, Su-Tae Kang*, Bang Yeon Lee, Kyeong-Taek Koh, Gum-Sung Ryu (2016) <span class="pub-title">Improvement in predicting post-cracking tensile behavior of ultra-high performance cementitious composites based on fiber orientation distribution</span>, <span class="pub-journal">Materials</span>, 9(10), 829, 1–16.
+        <a href="https://doi.org/10.3390/ma9100829" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2016-10-13</span>
+      </li>
+      <li class="pub-item" data-n="•">Su-Tae Kang, Kang Seok Lee, Jeong-Il Choi, Yun Lee, Burak Felekoğlu, Bang Yeon Lee* (2016) <span class="pub-title">Control of tensile behavior of ultra-high performance concrete through artificial flaws and fiber hybridization</span>, <span class="pub-journal">International Journal of Concrete Structures and Materials</span>, 10(Supplement 3), 33–41. <a href="https://doi.org/10.1007/s40069-016-0155-6" target="_blank" rel="noopener">[DOI]</a> (Excellent Paper Award)
+        <span class="pub-date">Published 2016-06-28</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Bang Yeon Lee*, Ravi Ranade, Victor C. Li, Yun Lee (2016) <span class="pub-title">Ultra-high-ductile behavior of a polyethylene fiber-reinforced alkali-activated slag-based composite</span>, <span class="pub-journal">Cement and Concrete Composites</span>, 70, 153–158.
+        <a href="https://doi.org/10.1016/j.cemconcomp.2016.04.002" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2016-07</span>
+      </li>
+      <li class="pub-item" data-n="•">Su-Tae Kang, Jeong-Il Choi, Kyung-Taek Koh, Kang Seok Lee, Bang Yeon Lee* (2016) <span class="pub-title">Hybrid effects of steel fiber and microfiber on the tensile behavior of ultra-high performance concrete</span>, <span class="pub-journal">Composite Structures</span>, 145, 37–42.
+        <a href="https://doi.org/10.1016/j.compstruct.2016.02.075" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2016-06</span>
+      </li>
+      <li class="pub-item" data-n="•">Kang Seok Lee, Bang Yeon Lee*, Soo Yeon Seo (2016) <span class="pub-title">A seismic strengthening technique for reinforced concrete columns using sprayed FRP</span>, <span class="pub-journal">Polymers</span>, 8(4), 107, 1–21.
+        <a href="https://doi.org/10.3390/polym8040107" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2016-03-24</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Keum-Il Song, Jin-Kyu Song, Bang Yeon Lee* (2016) <span class="pub-title">Composite properties of high strength polyethylene fiber-reinforced cement and cementless composite</span>, <span class="pub-journal">Composite Structures</span>, 138, 116–121.
+        <a href="https://doi.org/10.1016/j.compstruct.2015.11.046" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2016-03</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Su-Tae Kang, Hae-Bum Yun, Yun Yong Kim* (2016) <span class="pub-title">Improved sectional image analysis technique for the evaluation of fiber orientations in fiber-reinforced cement-based materials</span>, <span class="pub-journal">Materials</span>, 9(1), 42.
+        <a href="https://doi.org/10.3390/ma9010042" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2016-01-12</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2015 -->
+  <div class="year-group">
+    <div class="year-label">2015</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Se-Jin Choi, Jeong-Il Choi, Jin-Kyu Song, Bang Yeon Lee* (2015) <span class="pub-title">Rheological and mechanical properties of fiber-reinforced alkali-activated composite</span>, <span class="pub-journal">Construction and Building Materials</span>, 96, 112–118.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2015.07.182" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2015-10</span>
+      </li>
+      <li class="pub-item" data-n="•">Jeong-Il Choi, Bang Yeon Lee* (2015) <span class="pub-title">Bonding properties of basalt fiber and strength reduction according to fiber orientation</span>, <span class="pub-journal">Materials</span>, 8, 6719–6727.
+        <a href="https://doi.org/10.3390/ma8105335" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2015-09-30</span>
+      </li>
+      <li class="pub-item" data-n="•">Chang-Geun Cho, Hyeon-Jin Lim, Bang-Yeon Lee, Yeol Choi* (2015) <span class="pub-title">Experiments and performances of strain-hardening fiber low cementitious composites</span>, <span class="pub-journal">Advances in Mechanical Engineering</span>, 7(6), 1–7.
+        <a href="https://doi.org/10.1177/1687814015585420" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2015-06-01</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2014 -->
+  <div class="year-group">
+    <div class="year-label">2014</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Jin Wook Bang, Bang Yeon Lee, Byung Jae Lee, Jung Hwan Hyun, Yun Yong Kim* (2014) <span class="pub-title">Effects of infilled concrete and longitudinal rebar on flexural performance of composite PHC pile</span>, <span class="pub-journal">Structural Engineering and Mechanics</span>, 52(4), 843–855.
+        <a href="https://doi.org/10.12989/sem.2014.52.4.843" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2014-11-25</span>
+      </li>
+      <li class="pub-item" data-n="•">Keum-Il Song, Jin-Kyu Song*, Bang Yeon Lee, Keun-Hyeok Yang (2014) <span class="pub-title">Carbonation characteristics of alkali activated blast-furnace slag mortar</span>, <span class="pub-journal">Advances in Materials Science and Engineering</span>, 2014, 32645, 11.
+        <a href="https://doi.org/10.1155/2014/326458" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2014-08-09</span>
+      </li>
+      <li class="pub-item" data-n="•">Jin-Wook Bang, Jeong-Hwan Hyun, Bang Yeon Lee, Yun Yong Kim* (2014) <span class="pub-title">Cyclic behavior of connection between footing and concrete-infilled composite PHC pile</span>, <span class="pub-journal">Structural Engineering and Mechanics</span>, 50(6), 741–754.
+        <a href="https://doi.org/10.12989/sem.2014.50.6.741" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2014-06-25</span>
+      </li>
+      <li class="pub-item" data-n="•">Kamile Tosun-Felekoğlu*, Burak Felekoğlu, Ravi Ranade, Bang Yeon Lee, Victor C. Li (2014) <span class="pub-title">The Role of flaw size and fiber distribution on tensile ductility of PVA-ECC</span>, <span class="pub-journal">Composites Part B: Engineering</span>, 56, 536–545.
+        <a href="https://doi.org/10.1016/j.compositesb.2013.08.089" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2014-01</span>
+      </li>
+      <li class="pub-item" data-n="•">Yun Yong Kim, Bang Yeon Lee, Jin-Wook Bang, Byung-Chan Han, Luciano Feo, Chang-Geun Cho* (2014) <span class="pub-title">Flexural performance of reinforced concrete beams strengthened with strain-hardening cementitious composite and high strength reinforcing steel bar</span>, <span class="pub-journal">Composites Part B: Engineering</span>, 56, 512–519.
+        <a href="https://doi.org/10.1016/j.compositesb.2013.08.069" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2014-01</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2013 -->
+  <div class="year-group">
+    <div class="year-label">2013</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Hong Jae Yim, Jae Hong Kim*, Bang Yeon Lee, Hyo-Gyoung Kwak (2013) <span class="pub-title">Air voids size distribution determined by ultrasonic attenuation</span>, <span class="pub-journal">Construction and Building Materials</span>, 47, 502–510.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2013.05.070" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2013-10</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Yun Yong Kim*, Seong-Tae Yi, Jin-Keun Kim (2013) <span class="pub-title">Automated image processing technique for detecting and analyzing concrete surface cracks</span>, <span class="pub-journal">Structure and Infrastructure Engineering</span>, 9(6), 567–577.
+        <a href="https://doi.org/10.1080/15732479.2011.593891" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2013-06</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2012 -->
+  <div class="year-group">
+    <div class="year-label">2012</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Chang-Geun Cho*, Hyun-Jin Lim, Jin-Kyu Song, Keun-Hyeok Yang, Victor C. Li (2012) <span class="pub-title">Strain hardening fiber reinforced alkali-activated mortar — a feasibility study</span>, <span class="pub-journal">Construction and Building Materials</span>, 37, 15–20.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2012.06.007" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2012-12</span>
+      </li>
+      <li class="pub-item" data-n="•">Seung Hee Kwon, Su-Tae Kang*, Bang Yeon Lee, Jin-Keun Kim (2012) <span class="pub-title">The variation of flow-dependent tensile behavior in radial flow dominant placing of ultra high performance fiber reinforced cementitious composites (UHPFRCC)</span>, <span class="pub-journal">Construction and Building Materials</span>, 33, 109–121.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2012.01.006" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2012-08</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Byoung-Chan Han, Chang-Geun Cho, Yun Yong Kim* (2012) <span class="pub-title">Flexural performance and fiber distribution of an extruded DFRCC panel</span>, <span class="pub-journal">Computers and Concrete</span>, 10(2), 105–119.
+        <a href="https://doi.org/10.12989/cac.2012.10.2.105" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2012-08-25</span>
+      </li>
+      <li class="pub-item" data-n="•">Chang-Geun Cho, Bang Yeon Lee, Byoung-Chan Han, Yun Yong Kim*, Seung-Jung Lee (2012) <span class="pub-title">Flexural behavior of extruded DFRCC panel and reinforced concrete composite slab</span>, <span class="pub-journal">Advances in Materials Science and Engineering</span>, 2012, 460541, 8 pages.
+        <a href="https://doi.org/10.1155/2012/460541" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2012-05-07</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2011 -->
+  <div class="year-group">
+    <div class="year-label">2011</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Su-Tae Kang, Bang Yeon Lee, Jin-Keun Kim, Yun Yong Kim* (2011) <span class="pub-title">The effect of fibre distribution characteristics on the flexural strength of steel fiber-reinforced ultra high strength concrete</span>, <span class="pub-journal">Construction and Building Materials</span>, 25(5), 2450–2457.
+        <a href="https://doi.org/10.1016/j.conbuildmat.2010.11.057" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2011-05</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2010 -->
+  <div class="year-group">
+    <div class="year-label">2010</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Taemin Kim, Yun Yong Kim* (2010) <span class="pub-title">Fluorescence characteristic analysis for discriminating fibers in cementitious composites</span>, <span class="pub-journal">Journal of Advanced Concrete Technology</span>, 8(3), 377–344.
+        <a href="https://doi.org/10.3151/jact.8.337" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2010-10-28</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Jin-Keun Kim, Yun Yong Kim* (2010) <span class="pub-title">Prediction of ECC tensile stress-strain curves based on modified fiber bridging relations considering fiber distribution characteristics</span>, <span class="pub-journal">Computers and Concrete</span>, 7(5), 455–468.
+        <a href="https://doi.org/10.12989/cac.2010.7.5.455" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2010-10-25</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Yun Lee, Jin-Keun Kim, Yun Yong Kim* (2010) <span class="pub-title">Micromechanics-based fiber-bridging analysis of strain-hardening cementitious composite accounting for fiber distribution</span>, <span class="pub-journal">Computer Modeling in Engineering &amp; Sciences</span>, 61(2), 111–132.
+        <a href="https://doi.org/10.3970/cmes.2010.061.111" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2010-05</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2009 -->
+  <div class="year-group">
+    <div class="year-label">2009</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Jae Hong Kim, Jin-Keun Kim* (2009) <span class="pub-title">Optimum concrete mixture proportion based on a database considering regional characteristics</span>, <span class="pub-journal">Journal of Computing in Civil Engineering-ASCE</span>, 23(5), 258–265.
+        <a href="https://doi.org/10.1061/(ASCE)0887-3801(2009)23:5(258)" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2009-09</span>
+      </li>
+      <li class="pub-item" data-n="•">Bang Yeon Lee, Jin-Keun Kim, Jeong-Su Kim, Yun Yong Kim* (2009) <span class="pub-title">Quantitative evaluation technique of PVA (Polyvinyl Alcohol) fiber dispersion in engineered cementitious composites</span>, <span class="pub-journal">Cement and Concrete Composites</span>, 31(6), 408–417.
+        <a href="https://doi.org/10.1016/j.cemconcomp.2009.04.002" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2009-07</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 2008 -->
+  <div class="year-group">
+    <div class="year-label">2008</div>
+    <ul class="pub-list">
+      <li class="pub-item" data-n="•">Yun Lee, Bang Yeon Lee, Seung Hee Kwon, Yun Yong Kim, Jin-Keun Kim* (2008) <span class="pub-title">Long-term behaviour of a reinforced concrete wall under compressive stress applied to part of the wall's entire width</span>, <span class="pub-journal">Magazine of Concrete Research</span>, 60(10), 759–768.
+        <a href="https://doi.org/10.1680/macr.2008.00090" target="_blank" rel="noopener">[DOI]</a>
+        <span class="pub-date">Published 2008-12</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Patents -->
+  <h2 class="section-title" style="margin-top:40px">Patents</h2>
+  <div class="info-box">
+    <ul style="font-size:0.88rem; line-height:2; padding-left:18px">
+      <li><span lang="ko">균열자기치유 기능성 복합재료조성물, 상기 조성물 제조방법 및 상기 조성물을 이용한 고내구성 콘크리트응용제품 (출원: 2021.08.03, 등록: 2024) — 발명자: 이방연, 최정일, 이광명</span></li>
+      <li><span lang="ko">고연성 섬유보강 시멘트 복합체 및 이의 제조방법,</span> <strong>10-2634808</strong> <span lang="ko">(출원: 2021.08.19, 등록: 2024.02.02) — 발명자: 이방연, 양강혁, 최정일, 박세언, 김영민</span></li>
+      <li><span lang="ko">카고메 트러스부재를 포함하는 소음저감형 철근콘크리트슬래브 구조체 및 제조방법,</span> <strong>10-2184548</strong> <span lang="ko">(출원: 2018.06.12, 등록: 2020.11.24) — 발명자: 황재승, 이방연</span></li>
+      <li><span lang="ko">카고메 트러스부재를 포함하는 소음저감형 철근콘크리트슬래브 구조체 및 그 구조체를 포함하는 바닥구조체,</span> <strong>10-2184551</strong> <span lang="ko">(출원: 2018.06.12, 등록: 2020.11.24) — 발명자: 황재승, 이방연</span></li>
+      <li><span lang="ko">매스 콘크리트용 초저발열 무시멘트 결합재,</span> <strong>10-2014870</strong> <span lang="ko">(출원: 2017.11.23, 등록: 2019.08.21) — 발명자: 송진규, 이광명, 이방연, 송금일</span></li>
+      <li><span lang="ko">인발시편, 인발시편 제조방법 및 인발 시험장치,</span> <strong>10-1990589</strong> <span lang="ko">(출원: 2017.03.08, 등록: 2019.06.12) — 발명자: 김윤용, 방진욱, 이방연, 현정환</span></li>
+      <li><span lang="ko">디지털이미지프로세싱을 이용한 콘크리트중성화영역 검출방법,</span> <strong>10-1848067</strong> <span lang="ko">(출원: 2016.11.07, 등록: 2018.04.05) — 발명자: 이방연, 송진규, 송금일, 최정일, 이광명</span></li>
+      <li><span lang="ko">고감쇠 폴리우레탄콘크리트복합체, 그 제조방법 및 콘크리트응용제품,</span> <strong>10-1838234</strong> <span lang="ko">(출원: 2016.11.03, 등록: 2018.03.07) — 발명자: 황재승, 이강석, 이봉기, 이방연, 최정일</span></li>
+      <li><span lang="ko">고감쇠 폴리우레탄복합체, 상기 복합체 제조방법 및 그 응용 제품,</span> <strong>10-1801328</strong> <span lang="ko">(출원: 2016.05.04, 등록: 2017.11.20) — 발명자: 황재승, 이강석, 이봉기, 이방연</span></li>
+      <li><span lang="ko">알칼리 활성 슬래그기반 섬유보강 콘크리트 복합재료 및 상기 복합재료로 제조된 콘크리트 응용제품,</span> <strong>10-1713022</strong> <span lang="ko">(출원: 2015.07.17, 등록: 2017.02.28) — 발명자: 이방연, 송진규</span></li>
+      <li><span lang="ko">피에이치씨 파일의 성능을 예측하는 방법,</span> <strong>10-0994640</strong> <span lang="ko">(출원: 2010.08.19, 등록: 2010.11.09) — 발명자: 김윤용, 이방연, 방진욱</span></li>
+      <li><span lang="ko">섬유가교해석방법 및 섬유가교해석에 의한 섬유복합재료의 인장성능을 예측하는 방법,</span> <strong>10-0947176</strong> <span lang="ko">(출원: 2009.10.12, 등록: 2010.03.04) — 발명자: 김윤용, 이방연</span></li>
+      <li><span lang="ko">경량 시멘트 복합체 및 그 제조 방법,</span> <strong>10-0945141</strong> <span lang="ko">(출원: 2009.08.25, 등록: 2010.02.23) — 발명자: 김윤용, 김정수, 이방연, 방진욱</span></li>
+      <li><span lang="ko">섬유 이미지의 검출 성능을 향상시키기 위한 처리 방법,</span> <strong>10-0869469</strong> <span lang="ko">(출원: 2008.04.01, 등록: 2008.11.13) — 발명자: 김진근, 이방연, 김윤용, 김정수</span></li>
+      <li><span lang="ko">영상 처리에 의한 휴대용 콘크리트 표면 균열 측정 장치 및 방법,</span> <strong>10-0765047</strong> <span lang="ko">(출원: 2006.04.06, 등록: 2007.10.01) — 발명자: 이방연, 김진근</span></li>
+    </ul>
+  </div>
+
+  <!-- Technical Transfer -->
+  <h2 class="section-title" style="margin-top:40px">Technical Transfer</h2>
+  <div class="info-box">
+    <ul style="font-size:0.88rem; line-height:2; padding-left:18px">
+      <li><span lang="ko">고감쇠 폴리우레탄복합체 (10-2016-0055291) → (주)아이에스피건축사사무소 (2019.10.17)</span></li>
+      <li><span lang="ko">고감쇠 폴리우레탄콘크리트복합체 (10-1838234) → 우리종합산업(주) (2023.10.23) — 특허권 이전</span></li>
+    </ul>
+  </div>
+
+  <!-- Books -->
+  <h2 class="section-title" style="margin-top:40px">Books</h2>
+  <div class="info-box">
+    <ul style="font-size:0.88rem; line-height:2; padding-left:18px">
+      <li><span lang="ko">이방연 외 (2016)</span> <em><span lang="ko">콘크리트 구조물의 지속가능 보수보강 기술</span></em><span lang="ko">, 기문당. ISBN: 978-89-6225-740-3</span></li>
+      <li><span lang="ko">이방연 외 (2016)</span> <em><span lang="ko">콘크리트와 환경</span></em><span lang="ko">, 기문당. ISBN: 978-89-6225-720-5</span></li>
+      <li><span lang="ko">김윤용, 이방연, 이창환 (2013)</span> <em><span lang="ko">유연 콘크리트 (ECC)</span></em><span lang="ko">, 한국과학기술정보연구원. ISBN: 978-89-294-0360-7</span></li>
+    </ul>
+  </div>
+
+  <!-- Magazine Articles -->
+  <h2 class="section-title" style="margin-top:40px">Magazine Articles</h2>
+  <div class="info-box">
+    <ul style="font-size:0.88rem; line-height:2; padding-left:18px">
+      <li><span lang="ko">이방연 (2023), "Bending Beyond Steel: CNU Professor Lee Bang Yeon Develops World's Most Bendable Concrete",</span> <em>Gwangju News</em> #261.</li>
+      <li><span lang="ko">이방연 (2020), 전남대학교 건축학부 건설재료연구실,</span> <em><span lang="ko">한국건축시공학회 건축시공</span></em>, 20(4), 44–48.</li>
+      <li><span lang="ko">이방연 (2020), 탐방기사 전남대학교 건축학부 건설재료연구실,</span> <em><span lang="ko">한국구조물진단유지관리공학회학회지</span></em>, 24(1), 68–73.</li>
+      <li><span lang="ko">박찬규, 이방연 (2019), 연구전문위원회 소개 (KCI205 고성능콘크리트위원회),</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 31(2), 66–68.</li>
+      <li><span lang="ko">이방연 (2018), 건축공학과 교육과정(전남대학교 사례 소개),</span> <em><span lang="ko">대한건축학회 건축</span></em>, 62(5).</li>
+      <li><span lang="ko">이방연 (2018), 4차 변형경화형 시멘트 기반 복합재료 국제학술회의 참가기,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 30(1).</li>
+      <li><span lang="ko">이강석, 황재승, 이방연 (2017), 진동 저감을 위한 고감쇠 폴리우레탄 기반 복합재료 제조 및 특성,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 29(6).</li>
+      <li><span lang="ko">이강석, 황재승, 이봉기, 이방연 (2017), 나노전기방사 기술을 융합한 등가감쇠 10%급 다기능 콘크리트 개발,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 29(1).</li>
+      <li><span lang="ko">김윤용, 이방연, 방진욱 (2016), 합성 PHC말뚝의 특성과 설계법,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 28(2).</li>
+      <li><span lang="ko">송진규, 이방연 (2015), 전남대학교 건축학부 콘크리트 구조시스템 및 건설재료 연구실,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 27(4).</li>
+      <li><span lang="ko">이방연 (2015), 무시멘트 변형경화형 복합재료의 특성,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 27(4).</li>
+      <li><span lang="ko">이방연 (2015), 섬유보강 콘크리트 국제 워크숍 참가기,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 27(2).</li>
+      <li><span lang="ko">이방연 (2014), 철강산업 부산자원 현황 및 활용 현황,</span> <em><span lang="ko">한국건설순환자원학회지</span></em>, 9(3).</li>
+      <li><span lang="ko">강수태, 이방연, 고경택 (2013), 섬유보강 시멘트계 재료의 섬유 분산성 및 방향성 예측,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 25(3).</li>
+      <li><span lang="ko">이방연 (2013), 신진연구자 소개,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 25(3).</li>
+      <li><span lang="ko">조창근, 이방연 (2012), 한국콘크리트학회 광주전남지역연구회 창립총회,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 25(3).</li>
+      <li><span lang="ko">이방연 (2011), 콘크리트와 평생 함께 하려면...,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 23(5).</li>
+      <li><span lang="ko">김진근, 이방연, 설현철 (2008), 사회기반 콘크리트구조물의 성능평가 통합 시스템 구축,</span> <em><span lang="ko">한국콘크리트학회지</span></em>, 20(1).</li>
+    </ul>
+  </div>
+
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Construction Materials Lab</strong>
+      School of Architecture, Chonnam National University · © 2025 Prof. Bang Yeon Lee
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="professor.html">Professor</a>
+      <a href="projects.html">Projects</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/nav.js?v=4"></script>
+</body>
+</html>
