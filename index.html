@@ -6,7 +6,7 @@
   <title>Construction Materials Lab — Chonnam National University</title>
   <meta name="description" content="Construction Materials Lab (건설재료 연구실), (Graduate) Department of Architecture and Civil Engineering, (Undergraduate) School of Architecture, Chonnam National University. Prof. Bang Yeon Lee.">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/ai-research.css">
+  <link rel="stylesheet" href="css/ai-research.css?v=2">
 </head>
 <body>
 
@@ -105,18 +105,29 @@
 
       <article class="ai-research__panel" id="ai-panel-wiki">
         <figure class="ai-research__diagram ai-research__diagram--wiki">
-          <figcaption>Example topics in the knowledge graph</figcaption>
-          <div class="ai-research__graph" aria-hidden="true">
-            <span class="ai-research__edge"></span><span class="ai-research__edge"></span>
-            <span class="ai-research__edge"></span><span class="ai-research__edge"></span>
-            <span class="ai-research__hub">Research notes</span>
-            <span class="ai-research__node">ECC</span><span class="ai-research__node">SHCC</span>
-            <span class="ai-research__node">UHPC</span><span class="ai-research__node">Geopolymers</span>
+          <figcaption><span>Cementitious Composites Knowledge Graph</span><span data-wiki-counts></span></figcaption>
+          <div class="ai-research__graph">
+            <canvas aria-hidden="true"></canvas>
+            <p data-wiki-status lang="ko">전체 그래프는 LLM Wiki에서 탐색할 수 있습니다.</p>
           </div>
+          <ul class="ai-research__legend" aria-label="Graph legend" hidden>
+            <li data-kind="concept">Concept</li><li data-kind="source_note">Paper note</li>
+            <li data-kind="reference_book">Reference</li><li data-kind="overview">Synthesis</li>
+          </ul>
         </figure>
         <div class="ai-research__copy">
           <h3>LLM Wiki</h3>
-          <p lang="ko">ECC, SHCC, UHPC, 지오폴리머에 관한 연구 노트를 지식 그래프로 탐색합니다. 노트 간 연결을 따라가며 관련 개념과 문헌을 찾을 수 있습니다.</p>
+          <p lang="ko">시멘트계 복합재료 문헌을 개념·논문 노트·참고문헌으로 연결합니다. 주제를 선택하면 해당 노트와 직접 연결된 문헌이 강조됩니다.</p>
+          <div class="ai-research__topics" role="group" aria-label="Highlight a research topic" hidden>
+            <button type="button" data-wiki-topic="">Overview</button>
+            <button type="button" data-wiki-topic="fiber-bridging-constitutive-law">Fiber bridging</button>
+            <button type="button" data-wiki-topic="crack-width-control">Crack control</button>
+            <button type="button" data-wiki-topic="sustainability-low-carbon-binders">Low-carbon binders</button>
+          </div>
+          <div class="ai-research__selection" hidden>
+            <p lang="ko" aria-live="polite" data-wiki-selection></p>
+            <a target="_blank" rel="noopener" data-wiki-note hidden>Read the selected note <span aria-hidden="true">↗</span></a>
+          </div>
           <a href="https://ekvm80.github.io/llm-wiki-en/" target="_blank" rel="noopener">Explore the Knowledge Graph <span aria-hidden="true">↗</span></a>
         </div>
       </article>
@@ -376,6 +387,6 @@
 
 <script src="js/nav.js"></script>
 <script src="js/pin-gate.js"></script>
-<script src="js/ai-research.js"></script>
+<script src="js/ai-research.js?v=2"></script>
 </body>
 </html>
