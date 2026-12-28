@@ -6,6 +6,7 @@
   <title>Construction Materials Lab — Chonnam National University</title>
   <meta name="description" content="Construction Materials Lab (건설재료 연구실), (Graduate) Department of Architecture and Civil Engineering, (Undergraduate) School of Architecture, Chonnam National University. Prof. Bang Yeon Lee.">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/ai-research.css">
 </head>
 <body>
 
@@ -65,16 +66,79 @@
 </section>
 
 <!-- AI INTEGRATED RESEARCH SYSTEM -->
-<section class="section">
+<section class="section ai-research" id="ai-research" aria-labelledby="ai-research-title">
   <div class="container">
-    <h2 class="section-title">AI Integrated Research System</h2>
-    <div class="links-grid">
-      <a href="https://ekvm80.github.io/freedom/" class="link-pill" target="_blank" rel="noopener">Freedom &amp; Hermes (AI 연구·행정 인프라 가이드)</a>
-      <a href="https://ekvm80.github.io/llm-wiki-en/" class="link-pill" target="_blank" rel="noopener">LLM Wiki (Cementitious Composites Knowledge Graph)</a>
-      <a href="https://ekvm80.github.io/ecc-research-atlas/" class="link-pill" target="_blank" rel="noopener"
-         data-pin-gate
-         data-pin-label="ECC Research Atlas"
-         data-pin-hash="0e1a3aec7fd93fa52fea73290fec50e6cf62fb1fa6d03b9ebc0a0a3272232339">ECC Research Atlas <span class="pin-lock" aria-hidden="true">&#128274;</span></a>
+    <h2 class="section-title" id="ai-research-title">AI Integrated Research System</h2>
+    <div class="ai-research__surface" data-ai-research>
+      <p class="ai-research__intro" lang="ko">AI 에이전트로 연구 업무를 지원하고, 시멘트계 복합재료 문헌을 연결하며, ECC의 연구 결과를 원문 근거까지 추적합니다.</p>
+      <div class="ai-research__tabs" hidden>
+        <button type="button" id="ai-tab-freedom" aria-controls="ai-panel-freedom">
+          <span>Freedom &amp; Hermes</span><small>Agent infrastructure</small>
+        </button>
+        <button type="button" id="ai-tab-wiki" aria-controls="ai-panel-wiki">
+          <span>LLM Wiki</span><small>Literature discovery</small>
+        </button>
+        <button type="button" id="ai-tab-atlas" aria-controls="ai-panel-atlas">
+          <span>ECC Research Atlas</span><small>Claim &amp; evidence</small>
+        </button>
+      </div>
+
+      <article class="ai-research__panel" id="ai-panel-freedom">
+        <figure class="ai-research__diagram ai-research__diagram--infra">
+          <figcaption>Two-layer agent infrastructure</figcaption>
+          <div class="ai-research__stack" aria-hidden="true">
+            <div class="ai-research__layer ai-research__layer--hermes">
+              <strong>Hermes Agent</strong><span>Assistant on Mac</span>
+            </div>
+            <div class="ai-research__layer">
+              <strong>Freedom</strong><span>Shared AI workspace &amp; tools</span>
+            </div>
+            <div class="ai-research__devices"><span>Mac</span><span>Desktop</span><span>Laptop</span></div>
+          </div>
+        </figure>
+        <div class="ai-research__copy">
+          <h3>Freedom &amp; Hermes</h3>
+          <p lang="ko">Freedom은 여러 기기에서 같은 AI 도구와 연구 자료를 활용하는 공통 작업 환경입니다. Mac의 Hermes는 메신저로 위임받은 업무를 처리하고 결과를 보고합니다.</p>
+          <a href="https://ekvm80.github.io/freedom/" target="_blank" rel="noopener"><span lang="ko">AI 연구·행정 인프라 가이드</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="ai-research__panel" id="ai-panel-wiki">
+        <figure class="ai-research__diagram ai-research__diagram--wiki">
+          <figcaption>Example topics in the knowledge graph</figcaption>
+          <div class="ai-research__graph" aria-hidden="true">
+            <span class="ai-research__edge"></span><span class="ai-research__edge"></span>
+            <span class="ai-research__edge"></span><span class="ai-research__edge"></span>
+            <span class="ai-research__hub">Research notes</span>
+            <span class="ai-research__node">ECC</span><span class="ai-research__node">SHCC</span>
+            <span class="ai-research__node">UHPC</span><span class="ai-research__node">Geopolymers</span>
+          </div>
+        </figure>
+        <div class="ai-research__copy">
+          <h3>LLM Wiki</h3>
+          <p lang="ko">ECC, SHCC, UHPC, 지오폴리머에 관한 연구 노트를 지식 그래프로 탐색합니다. 노트 간 연결을 따라가며 관련 개념과 문헌을 찾을 수 있습니다.</p>
+          <a href="https://ekvm80.github.io/llm-wiki-en/" target="_blank" rel="noopener">Explore the Knowledge Graph <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="ai-research__panel" id="ai-panel-atlas">
+        <figure class="ai-research__diagram ai-research__diagram--atlas">
+          <figcaption>Trace a claim to its source</figcaption>
+          <ol class="ai-research__trace" aria-hidden="true">
+            <li><strong>Claim</strong><span>What did the study find?</span></li>
+            <li><strong>Evidence</strong><span>What supports the finding?</span></li>
+            <li><strong>Paper card</strong><span>Which paper is the source?</span></li>
+          </ol>
+        </figure>
+        <div class="ai-research__copy">
+          <h3>ECC Research Atlas</h3>
+          <p lang="ko">ECC·SHCC 문헌의 연구 결과를 근거와 논문 카드로 연결합니다. 개념 네트워크와 연표로 연구의 흐름을 살펴보고, 강의 모듈에서 주요 개념을 학습할 수 있습니다.</p>
+          <a href="https://ekvm80.github.io/ecc-research-atlas/" target="_blank" rel="noopener"
+             data-pin-gate
+             data-pin-label="ECC Research Atlas"
+             data-pin-hash="0e1a3aec7fd93fa52fea73290fec50e6cf62fb1fa6d03b9ebc0a0a3272232339">Open the Atlas <small class="ai-research__access">PIN required</small></a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -312,5 +376,6 @@
 
 <script src="js/nav.js"></script>
 <script src="js/pin-gate.js"></script>
+<script src="js/ai-research.js"></script>
 </body>
 </html>
